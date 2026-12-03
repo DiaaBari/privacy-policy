@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Sosu Farm | سياسة الخصوصية — صوصو في المزرعة</title>
+<meta name="description" content="Privacy Policy for the Sosu Farm game by dm. سياسة خصوصية لعبة صوصو في المزرعة.">
+<link rel="icon" type="image/png" href="app-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="lang.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container">
+    <div class="brand"><img class="logo" src="app-icon.png" alt="">
+      <span class="ar">صوصو في المزرعة</span><span class="en">Sosu Farm</span></div>
+    <nav class="site">
+      <a href="index.html"><span class="ar">الرئيسية</span><span class="en">Home</span></a>
+      <a href="support.html"><span class="ar">الدعم</span><span class="en">Support</span></a>
+      <a href="privacy.html"><span class="ar">الخصوصية</span><span class="en">Privacy</span></a>
+      <a href="terms.html"><span class="ar">الشروط</span><span class="en">Terms</span></a>
+      <button class="langbtn" onclick="toggleLang()"><span class="ar">English</span><span class="en">العربية</span></button>
+    </nav>
+  </div>
+</header>
+<div class="ribbon"></div>
+
+<main class="container"><article class="doc">
+<h1><span class="ar">سياسة الخصوصية</span><span class="en">Privacy Policy</span></h1>
+<p class="updated"><span class="ar">آخر تحديث: ٣ ديسمبر ٢٠٢٦</span><span class="en">Last updated: December 3, 2026</span></p>
+
+<h2><span class="ar">١. مقدمة</span><span class="en">1. Introduction</span></h2>
+<p><span class="ar">نحن «dm»، مطوّرو وناشرو لعبة «صوصو في المزرعة» (Sosu Farm: Push Sort Puzzle) — وهي لعبة ألغاز ترتيب: بلاطات من ثمار المزرعة وحيواناتها مختلطة في أعمدة، يدفع اللاعب البلاطة التي يحملها في أعلى عمود فتخرج بلاطة العمود السفلية، حتى يصبح كل عمود من نوع واحد. واجهة اللعبة بالعربية والإنجليزية.</span><span class="en">We are dm, the developer and publisher of "Sosu Farm: Push Sort Puzzle" (صوصو في المزرعة) — a sorting puzzle game: tiles of farm crops and animals are mixed up in columns, and the player pushes the tile they hold into the top of a column so its bottom tile pops out, until every column holds a single kind. The game's interface is in Arabic and English.</span></p>
+<p><span class="ar">توضّح سياسة الخصوصية هذه ما الذي يُجمع عند استخدامك للّعبة على أنظمة iOS وAndroid، ولأي غرض، ومع مَن يُشارَك، وما الخيارات المتاحة لك. باستخدامك للّعبة فإنك توافق على الممارسات الموضّحة هنا.</span><span class="en">This Privacy Policy explains what is collected when you use the game on iOS and Android, for what purpose, who it is shared with, and the choices available to you. By using the game, you agree to the practices described here.</span></p>
+
+<div class="note">
+<p><span class="ar"><strong>الخلاصة:</strong> لا حساب في اللعبة، ولا نُشغّل أي خوادم، ولا نطلب اسمك ولا بريدك. تقدّمك يبقى على جهازك، واللعبة تعمل بلا إنترنت. وتعرض اللعبة <strong>إعلانات من Google AdMob</strong> (القسم ٣)، وتستعمل <strong>Firebase من Google</strong> لإحصاءات لعب مجهّلة وتقارير الأعطال (القسم ٤)، لنعرف أي المراحل صعبة أكثر من اللازم ونصلح الأعطال. ولا تُستعمل إحصاءات Firebase للإعلانات أبداً.</span><span class="en"><strong>The short version:</strong> the game has no account, we run no servers, and we never ask for your name or email. Your progress stays on your device, and the game plays offline. The game shows <strong>ads from Google AdMob</strong> (section 3) and uses <strong>Google's Firebase</strong> for pseudonymous gameplay statistics and crash reports (section 4), so we can tell which levels are too hard and fix crashes. Firebase statistics are never used for advertising.</span></p>
+</div>
+
+<h2><span class="ar">٢. ما يُحفظ على جهازك</span><span class="en">2. What Is Stored on Your Device</span></h2>
+<p><span class="ar">اللعبة لا تتطلّب إنشاء حساب ولا تسجيل دخول، ولا تسألك عن اسمك ولا بريدك ولا رقم هاتفك ولا أي بيانات تعريف شخصية. تُحفظ البيانات التالية محلياً على جهازك فقط عبر Unity PlayerPrefs (تحت مفاتيح تبدأ بـ<code>fs.</code>)، ولا تُرسل إلينا:</span><span class="en">The game requires no account and no login, and never asks for your name, email, phone number, or any personally identifying information. The following is stored locally on your device only, via Unity PlayerPrefs (under keys starting with <code>fs.</code>), and is not sent to us:</span></p>
+<ul>
+<li><span class="ar">تقدّمك: آخر مرحلة وصلت إليها، ونجوم كل مرحلة ومجموعها، ونسخة منحنى الصعوبة التي لُعبت بها كل مرحلة كي لا تتغيّر مرحلة لعبتها.</span><span class="en">Your progress: the furthest level you reached, the stars for each level and their total, and the version of the difficulty curve each level was played with, so a level you played never changes.</span></li>
+<li><span class="ar">لوح المرحلة التي خرجت منها في منتصفها، لتعود إليها كما تركتها.</span><span class="en">The board of a level you left halfway, so you can come back to it as you left it.</span></li>
+<li><span class="ar">عدد التلميحات المجانية الباقية لك في المرحلة الحالية.</span><span class="en">How many free hints you have left in the current level.</span></li>
+<li><span class="ar">إعداداتك: الصوت واللغة.</span><span class="en">Your settings: sound and language.</span></li>
+</ul>
+<p><span class="ar">أما ما تحفظه مكتبات Google على جهازك (قرار موافقتك ومعرّف تثبيت Firebase) فيصفه القسمان ٣ و٤.</span><span class="en">What Google's libraries store on your device (your consent choice and the Firebase installation ID) is described in sections 3 and 4.</span></p>
+
+<h2><span class="ar">٣. الإعلانات (Google AdMob)</span><span class="en">3. Ads (Google AdMob)</span></h2>
+<p><span class="ar">تحتوي اللعبة على مكتبة <strong>Google Mobile Ads</strong> (AdMob)، وتعرض نوعين من الإعلانات. لا لافتات (بانر) فيها:</span><span class="en">The game includes the <strong>Google Mobile Ads</strong> (AdMob) library and shows two kinds of ads. There are no banners:</span></p>
+<ul>
+<li><span class="ar"><strong>إعلان مكافأة تختار مشاهدته:</strong> لكل مرحلة ثلاثة تلميحات مجانية؛ وبعدها يمكنك أن تختار مشاهدة إعلان لتنال ثلاثة تلميحات أخرى. لا يظهر إلا إذا ضغطت زر التلميح، ومراحل التعليم الأولى تلميحاتها مجانية دائماً.</span><span class="en"><strong>A rewarded ad you choose to watch:</strong> every level has three free hints; after that you can choose to watch an ad to get three more. It never appears unless you tap the hint button, and the first tutorial levels always have free hints.</span></li>
+<li><span class="ar"><strong>إعلان قصير بعد الفوز:</strong> يظهر أحياناً بعد الفوز بمرحلة، بدءاً من المرحلة السادسة، مرة كل فوزين على الأكثر، وبعد دقيقتين ونصف على الأقل من أي إعلان آخر. لا يظهر أثناء اللعب أبداً.</span><span class="en"><strong>A short ad after a win:</strong> shown now and then after you win a level, from level 6 on, at most once every two wins and at least two and a half minutes after any other ad. It never appears during play.</span></li>
+</ul>
+<p><span class="ar">لعرض الإعلانات وقياسها ومنع الاحتيال، <strong>تجمع Google</strong> عبر مكتبتها في اللعبة البيانات التالية، وترسلها إلى خوادمها مباشرة — نحن لا نستقبلها ولا نراها:</span><span class="en">To show and measure ads and to prevent fraud, <strong>Google collects</strong> the following through its library in the game, and sends it straight to its own servers — we never receive or see it:</span></p>
+<ul>
+<li><span class="ar">معرّف الإعلان على جهازك: AAID على Android، وIDFA على iOS إن سمحت بالتتبّع. ولهذا تتضمّن الحزمة على Android صلاحية <code>com.google.android.gms.permission.AD_ID</code>.</span><span class="en">Your device's advertising ID: the AAID on Android, and the IDFA on iOS if you allow tracking. This is why the Android package includes the <code>com.google.android.gms.permission.AD_ID</code> permission.</span></li>
+<li><span class="ar">موقعك التقريبي، المستنتج من عنوان IP.</span><span class="en">Your approximate location, derived from your IP address.</span></li>
+<li><span class="ar">تفاعلك مع الإعلانات: ما عُرض عليك، وهل شاهدته أو ضغطته.</span><span class="en">Your interactions with ads: what was shown to you, and whether you watched or tapped it.</span></li>
+<li><span class="ar">معلومات الجهاز وبيانات الأعطال والأداء الخاصة بالإعلانات.</span><span class="en">Device information, and ad-related crash and performance data.</span></li>
+</ul>
+<p><span class="ar">كيف تستعمل Google هذه البيانات: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">policies.google.com/technologies/ads</a>. ونطلب من Google ألّا تعرض في اللعبة إلا إعلانات تناسب من هم في سن ١٣ فما فوق (التصنيف T على الأكثر).</span><span class="en">How Google uses this data: <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">policies.google.com/technologies/ads</a>. We ask Google to show only ads suitable for ages 13 and up (rated T at most) in the game.</span></p>
+
+<h2><span class="ar">٤. إحصاءات اللعب وتقارير الأعطال (Firebase)</span><span class="en">4. Gameplay Statistics and Crash Reports (Firebase)</span></h2>
+<p><span class="ar">تحتوي اللعبة على <strong>Firebase Analytics</strong> و<strong>Firebase Crashlytics</strong> من Google. نستعملهما لغرضين لا غير: أن نعرف كيف تسير المراحل فعلاً (أيها صعب أكثر من اللازم، وأين يتوقّف اللاعبون) لنضبط صعوبتها، وأن نكتشف الأعطال ونصلحها. لا نستعملهما للإعلانات، ولا نبيع بياناتهما ولا نشاركها مع أي أحد.</span><span class="en">The game includes Google's <strong>Firebase Analytics</strong> and <strong>Firebase Crashlytics</strong>. We use them for two things only: to learn how the levels actually play (which are too hard, and where players stop) so we can tune their difficulty, and to find and fix crashes. We do not use them for advertising, and we never sell or share their data with anyone.</span></p>
+<h3><span class="ar">٤-١. Firebase Analytics</span><span class="en">4.1 Firebase Analytics</span></h3>
+<p><span class="ar">ترسل اللعبة أحداث لعب قليلة محدّدة:</span><span class="en">The game sends a small, fixed set of gameplay events:</span></p>
+<ul>
+<li><span class="ar">بدء مرحلة (رقمها، وهل هي إعادة).</span><span class="en">Starting a level (its number, and whether it is a restart).</span></li>
+<li><span class="ar">الفوز بمرحلة (رقمها، وعدد حركاتك، وأقصر حل لها، والنجوم).</span><span class="en">Winning a level (its number, your move count, its shortest solution, and the stars).</span></li>
+<li><span class="ar">استعمال تلميح (رقم المرحلة، وهل كان مجانياً أو من إعلان).</span><span class="en">Using a hint (the level number, and whether it was free or from an ad).</span></li>
+<li><span class="ar">انتهاء إعلان (نوعه، وهل ظهر، وهل نلت المكافأة).</span><span class="en">An ad finishing (its kind, whether it showed, and whether you earned the reward).</span></li>
+</ul>
+<p><span class="ar">ويجمع Firebase معها تلقائياً: معرّف تثبيت عشوائياً خاصاً بهذا التطبيق، وطراز الجهاز ونظام تشغيله ولغته، ونسخة التطبيق، والبلد المستنتج من عنوان IP، وأوقات فتح التطبيق ومدة الاستخدام. <strong>لا يقرأ Firebase في لعبتنا معرّف الإعلان</strong> (عطّلنا ذلك صراحةً)، ولا يعرف اسمك ولا بريدك، ولا نربط هذه الأحداث بأي هوية.</span><span class="en">Along with them, Firebase automatically collects: a random installation ID specific to this app, your device model, operating system and language, the app version, the country derived from your IP address, and when the app is opened and for how long. <strong>Firebase in our game does not read the advertising ID</strong> (we explicitly turned that off), it does not know your name or email, and we tie these events to no identity.</span></p>
+<p><span class="ar"><strong>الموافقة:</strong> تبدأ Firebase Analytics وكل أنواع الموافقة فيها <strong>مرفوضة</strong>. وفي المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا لا تُفعَّل الإحصاءات إلا إن وافقت على «تخزين المعلومات على جهازك أو الوصول إليها» في نموذج موافقة Google (القسم ٥)، وتتوقف إن سحبت موافقتك. وفي سائر البلدان تُفعَّل الإحصاءات. أما أنواع الموافقة الإعلانية في Firebase فتبقى مرفوضة دائماً في كل مكان، فلا تُستعمل هذه الإحصاءات لتخصيص الإعلانات.</span><span class="en"><strong>Consent:</strong> Firebase Analytics starts with <strong>every consent type denied</strong>. In the European Economic Area, the UK and Switzerland, statistics are turned on only if you agree to "store and/or access information on a device" in Google's consent form (section 5), and they stop if you withdraw it. In other countries statistics are on. Firebase's advertising consent types stay denied everywhere, always, so these statistics are never used to personalise ads.</span></p>
+<h3><span class="ar">٤-٢. Firebase Crashlytics</span><span class="en">4.2 Firebase Crashlytics</span></h3>
+<p><span class="ar">إن تعطّلت اللعبة، يُرسل تقرير عطل يتضمّن: مسار الخطأ في الكود، وطراز الجهاز ونظام تشغيله، ونسخة التطبيق، ومعرّف تثبيت عشوائياً لـCrashlytics، ورقم المرحلة التي كنت تلعبها. لا يتضمّن التقرير أي بيانات تعريف شخصية. نستعمله لإصلاح العطل فقط، وتحتفظ به Google مدة ٩٠ يوماً.</span><span class="en">If the game crashes, a crash report is sent containing: where in the code the error happened, your device model and operating system, the app version, a random Crashlytics installation ID, and the number of the level you were playing. The report contains no personally identifying information. We use it only to fix the crash, and Google keeps it for 90 days.</span></p>
+<p><span class="ar">كيف تتعامل Google مع بيانات Firebase: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a>.</span><span class="en">How Google handles Firebase data: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a>.</span></p>
+
+<h2><span class="ar">٥. الموافقة والتتبّع</span><span class="en">5. Consent and Tracking</span></h2>
+<ul>
+<li><span class="ar">في المنطقة الاقتصادية الأوروبية والمملكة المتحدة وسويسرا وبعض الولايات الأمريكية، يظهر عند أول تشغيل <strong>نموذج موافقة من Google</strong> تختار فيه. ولا تطلب اللعبة أي إعلان قبل أن تُحسم موافقتك.</span><span class="en">In the European Economic Area, the UK, Switzerland and some US states, a <strong>Google consent form</strong> appears on first launch, where you choose. The game requests no ad before your consent is settled.</span></li>
+<li><span class="ar">على iOS، يسألك النظام إن كنت تسمح للتطبيق بتتبّعك (App Tracking Transparency). إن رفضت، لا تصل مكتبة Google إلى معرّف IDFA.</span><span class="en">On iOS, the system asks whether you allow the app to track you (App Tracking Transparency). If you decline, Google's library cannot access the IDFA.</span></li>
+<li><span class="ar">إن رفضت، تبقى الإعلانات لكنها <strong>غير مخصّصة</strong>، واللعبة كلها كما هي.</span><span class="en">If you decline, ads still appear but are <strong>not personalised</strong>, and the whole game stays the same.</span></li>
+</ul>
+
+<h2><span class="ar">٦. سحب الموافقة أو تغييرها</span><span class="en">6. Withdrawing or Changing Consent</span></h2>
+<ul>
+<li><span class="ar"><strong>في اللعبة:</strong> الإعدادات ← «خيارات الخصوصية» (يظهر حيث تُفرض الموافقة).</span><span class="en"><strong>In the game:</strong> Settings → "Privacy options" (shown where consent is required).</span></li>
+<li><span class="ar"><strong>على iOS:</strong> إعدادات الجهاز ← الخصوصية والأمان ← التتبّع.</span><span class="en"><strong>On iOS:</strong> device Settings → Privacy &amp; Security → Tracking.</span></li>
+<li><span class="ar"><strong>على Android:</strong> إعدادات الجهاز ← Google ← الإعلانات ← حذف معرّف الإعلان.</span><span class="en"><strong>On Android:</strong> device Settings → Google → Ads → Delete advertising ID.</span></li>
+</ul>
+
+<h2><span class="ar">٧. خدمات الطرف الثالث</span><span class="en">7. Third-Party Services</span></h2>
+<p><span class="ar">نستعين بالمزوّدين التاليين، ولكلٍّ منهم سياسة خصوصية خاصة به:</span><span class="en">We rely on the following providers. Each has its own privacy policy:</span></p>
+<ul>
+<li><span class="ar">Google AdMob — لعرض الإعلانات وقياسها، وGoogle UMP لطلب الموافقة، على المنصّتين: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></span><span class="en">Google AdMob — to show and measure ads, and Google UMP to ask for consent, on both platforms: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></span></li>
+<li><span class="ar">Firebase Analytics وFirebase Crashlytics — لإحصاءات اللعب وتقارير الأعطال: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></span><span class="en">Firebase Analytics and Firebase Crashlytics — for gameplay statistics and crash reports: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">firebase.google.com/support/privacy</a></span></li>
+</ul>
+<p><span class="ar">والمحرّك الذي بُنيت به اللعبة من شركة Unity Technologies، ويعمل داخل التطبيق على جهازك. لا تُهيّئ اللعبة خدمات Unity السحابية، وUnity Analytics معطّلة (<a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">سياسة Unity</a>).</span><span class="en">The engine the game is built with comes from Unity Technologies and runs inside the app on your device. The game does not initialize Unity's cloud services, and Unity Analytics is disabled (<a href="https://unity.com/legal/privacy-policy" target="_blank" rel="noopener">Unity's policy</a>).</span></p>
+
+<h2><span class="ar">٨. لا مشتريات داخل التطبيق</span><span class="en">8. No In-App Purchases</span></h2>
+<p><span class="ar">اللعبة مجانية بالكامل: لا مشتريات داخلها، ولا اشتراكات، ولا نطلب أي معلومات دفع.</span><span class="en">The game is completely free: there are no in-app purchases, no subscriptions, and we never ask for any payment information.</span></p>
+
+<h2><span class="ar">٩. خصوصية الأطفال</span><span class="en">9. Children's Privacy</span></h2>
+<p><span class="ar">اللعبة <strong>غير موجّهة للأطفال دون سن الثالثة عشرة</strong>، وجمهورها من ١٣ عاماً فما فوق. لا نجمع عن قصد بيانات شخصية من أطفال دون ١٣ عاماً، وإعلانات اللعبة مقيّدة بما يناسب هذا الجمهور (التصنيف T على الأكثر). إن علمت أن طفلاً دون ١٣ عاماً يستخدم اللعبة وتريد أن نساعدك، فتواصل معنا.</span><span class="en">The game is <strong>not directed at children under 13</strong>; its audience is 13 and up. We do not knowingly collect personal data from children under 13, and the ads in the game are limited to what suits this audience (rated T at most). If you learn that a child under 13 is using the game and want our help, please contact us.</span></p>
+
+<h2><span class="ar">١٠. أمن البيانات والاتصال بالإنترنت</span><span class="en">10. Data Security &amp; Connectivity</span></h2>
+<p><span class="ar">اللعبة تعمل <strong>دون اتصال بالإنترنت</strong>: المراحل تُولَّد على جهازك نفسه، ولا يوجد لعب عبر الشبكة ولا مزامنة سحابية ولا لوحة صدارة. يُستخدم الاتصال لأمرين لا غير مع Google: <strong>الإعلانات</strong> (نموذج الموافقة وتحميل الإعلانات وعرضها)، و<strong>Firebase</strong> (إحصاءات اللعب وتقارير الأعطال). وتجري هذه الاتصالات عبر اتصال مشفّر. أما بياناتك المحفوظة فتبقى محلياً على جهازك، محميّة بحماية نظام التشغيل نفسه للتطبيقات.</span><span class="en">The game plays <strong>offline</strong>: levels are generated on your device itself, and there is no online play, no cloud sync, and no leaderboard. An internet connection is used for two things only, both with Google: <strong>ads</strong> (the consent form, loading and showing ads) and <strong>Firebase</strong> (gameplay statistics and crash reports). These connections are encrypted. Your saved data stays local to your device, protected by the operating system's own app protections.</span></p>
+
+<h2><span class="ar">١١. الاحتفاظ بالبيانات</span><span class="en">11. Data Retention</span></h2>
+<ul>
+<li><span class="ar">ما على جهازك يبقى حتى تحذف اللعبة.</span><span class="en">What is on your device stays until you delete the game.</span></li>
+<li><span class="ar">أحداث Firebase Analytics المرتبطة بمعرّف التثبيت تُحذف تلقائياً بعد شهرين، ولا يبقى بعدها إلا مجاميع إحصائية لا تدلّ على أحد.</span><span class="en">Firebase Analytics events tied to the installation ID are deleted automatically after two months; after that only aggregate totals that identify no one remain.</span></li>
+<li><span class="ar">تقارير الأعطال في Crashlytics تُحذف بعد ٩٠ يوماً.</span><span class="en">Crashlytics crash reports are deleted after 90 days.</span></li>
+<li><span class="ar">بيانات الإعلانات تحتفظ بها Google وفق سياستها.</span><span class="en">Ad data is kept by Google under its own policy.</span></li>
+</ul>
+
+<h2><span class="ar">١٢. حقوقك</span><span class="en">12. Your Rights</span></h2>
+<ul>
+<li><span class="ar"><strong>الوصول والحذف:</strong> لا نعرف من أنت، فإحصاءات Firebase مرتبطة بمعرّف تثبيت عشوائي لا باسمك. حذف اللعبة يمحو تقدّمها من جهازك ويُنهي معرّف التثبيت ذاك، فلا تُربط بك أي أحداث بعده، وتُحذف أحداثه القديمة تلقائياً كما في القسم ١١. وإن أردت أن نحذف بيانات Firebase مرتبطة بجهازك قبل ذلك، فراسلنا وسنساعدك.</span><span class="en"><strong>Access and deletion:</strong> we do not know who you are — Firebase statistics are tied to a random installation ID, not to your name. Deleting the game erases its progress from your device and ends that installation ID, so no further events are tied to you, and its old events are deleted automatically as in section 11. If you want us to delete Firebase data tied to your device sooner, write to us and we will help.</span></li>
+<li><span class="ar"><strong>الإحصاءات:</strong> في أوروبا والمملكة المتحدة وسويسرا تستطيع إيقافها من «خيارات الخصوصية» في الإعدادات.</span><span class="en"><strong>Statistics:</strong> in Europe, the UK and Switzerland you can turn them off from "Privacy options" in Settings.</span></li>
+<li><span class="ar"><strong>الإعلانات والتتبّع:</strong> يمكنك سحب موافقتك أو تغييرها في أي وقت كما في القسم ٦، وتبقى اللعبة كاملة.</span><span class="en"><strong>Ads and tracking:</strong> you can withdraw or change your consent at any time as in section 6, and the game stays complete.</span></li>
+</ul>
+
+<h2><span class="ar">١٣. المستخدمون الدوليون</span><span class="en">13. International Users</span></h2>
+<p><span class="ar">لا نُشغّل نحن خوادم. أما ما تعالجه Google (بيانات الإعلانات وبيانات Firebase) فقد يُخزَّن على خوادمها في دول مختلفة، منها الولايات المتحدة، وفق سياساتها وضماناتها لنقل البيانات.</span><span class="en">We run no servers. What Google processes (ad data and Firebase data) may be stored on its servers in various countries, including the United States, under its own policies and data-transfer safeguards.</span></p>
+
+<h2><span class="ar">١٤. التغييرات على هذه السياسة</span><span class="en">14. Changes to This Policy</span></h2>
+<p><span class="ar">قد نُحدّث سياسة الخصوصية هذه من حين لآخر. وعند إجراء تغييرات جوهرية، سنُحدّث تاريخ «آخر تحديث» أعلى هذه الصفحة. ننصحك بمراجعة هذه الصفحة دورياً.</span><span class="en">We may update this Privacy Policy from time to time. When we make material changes, we will update the "Last updated" date at the top of this page. We encourage you to review this page periodically.</span></p>
+
+<h2><span class="ar">١٥. تواصل معنا</span><span class="en">15. Contact Us</span></h2>
+<p><span class="ar">إذا كان لديك أي سؤال حول سياسة الخصوصية هذه، فتواصل معنا:</span><span class="en">If you have any questions about this Privacy Policy, contact us:</span></p>
+<div class="contact">
+<p><span class="ar">المطوّر: dm</span><span class="en">Developer: dm</span></p>
+<p><span class="ar">البريد الإلكتروني: <a href="mailto:diaa.themaster@gmail.com">diaa.themaster@gmail.com</a></span><span class="en">Email: <a href="mailto:diaa.themaster@gmail.com">diaa.themaster@gmail.com</a></span></p>
+<p><span class="ar">معرّف التطبيق: com.dow.sousfarm</span><span class="en">Application ID: com.dow.sousfarm</span></p>
+</div>
+</article></main>
+
+<footer class="site">
+  <div class="container">
+    <nav>
+      <a href="privacy.html"><span class="ar">سياسة الخصوصية</span><span class="en">Privacy Policy</span></a>
+      <a href="terms.html"><span class="ar">شروط الاستخدام</span><span class="en">Terms of Use</span></a>
+      <a href="support.html"><span class="ar">الدعم</span><span class="en">Support</span></a>
+      <a href="mailto:diaa.themaster@gmail.com" dir="ltr">diaa.themaster@gmail.com</a>
+    </nav>
+    <span class="cp">© 2026 dm — <span class="ar">جميع الحقوق محفوظة</span><span class="en">All rights reserved</span></span>
+  </div>
+</footer>
+
+</body>
+</html>
