@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سقاية البستان — Orchard Pipes: Water Puzzle</title>
+<meta name="description" content="Orchard Pipes: a calm pipe-rotation water puzzle by Mersal. Rotate pipes to bring water from the well to every tree. سقاية البستان: لغز ماء هادئ — دوّر الأنابيب وأوصل الماء من البئر لكل الأشجار.">
+<link rel="icon" type="image/png" href="app-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&family=Cairo:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="../riverescape/store-badges/style.css">
+<script src="lang.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container">
+    <div class="brand"><img class="logo" src="app-icon.png" alt="">
+      <span class="ar">سقاية البستان</span><span class="en">Orchard Pipes</span></div>
+    <nav class="site">
+      <a href="index.html"><span class="ar">الرئيسية</span><span class="en">Home</span></a>
+      <a href="support.html"><span class="ar">الدعم</span><span class="en">Support</span></a>
+      <a href="privacy.html"><span class="ar">الخصوصية</span><span class="en">Privacy</span></a>
+      <a href="terms.html"><span class="ar">الشروط</span><span class="en">Terms</span></a>
+      <button class="langbtn" onclick="toggleLang()"><span class="ar">English</span><span class="en">العربية</span></button>
+    </nav>
+  </div>
+</header>
+<div class="ribbon"></div>
+
+<main>
+  <section class="hero container">
+    <img class="appicon" src="app-icon.png" alt="">
+    <span class="badge-pill"><span class="ar">مجانية • بلا إعلانات • هادئة بلا مؤقّت • تعمل بلا إنترنت</span><span class="en">Free • No ads • Calm, no timer • Plays offline</span></span>
+    <h1><span class="ar">سقاية البستان 🌳</span><span class="en">Orchard Pipes 🌳</span></h1>
+    <p class="tag"><span class="ar">لغز ماء هادئ: <strong>دوّر قطع الأنابيب</strong> لتوصل الماء من البئر إلى كل شجرة في البستان. <strong>٣٦٠ مرحلة</strong> في ستة عوالم — الزيتون والبرتقال والعنب والتين والرمان واللوز — كل واحدة لها حلّ مضمون، بلا مؤقّت ولا خسارة. ومعها مرحلة جديدة كل يوم ووضع للتحدي — وبستانك يزهر ويكبر مع كل مرحلة.</span><span class="en">A calm water puzzle: <strong>rotate pipe pieces</strong> to bring water from the well to every tree in the orchard. <strong>360 levels</strong> in six worlds — olive, orange, grape, fig, pomegranate and almond — each with a guaranteed solution, no timer and no losing. Plus a new level every day and a challenge mode — and your orchard blooms and grows with every level.</span></p>
+    <div class="stores">
+      <a aria-disabled="true">
+        <img class="store-badge ar" src="../riverescape/store-badges/app-store-ar.svg" width="135" height="45" alt="حمّل التطبيق من App Store">
+        <img class="store-badge en" src="../riverescape/store-badges/app-store-en.svg" width="135" height="45" alt="Download on the App Store">
+      </a>
+      <a aria-disabled="true">
+        <img class="store-badge ar" src="../riverescape/store-badges/google-play-ar.png" width="173" height="67" alt="حمّل التطبيق من Google Play">
+        <img class="store-badge en" src="../riverescape/store-badges/google-play-en.png" width="173" height="67" alt="Get it on Google Play">
+      </a>
+    </div>
+    <p class="soon-note"><span class="ar">قريباً على App Store وGoogle Play.</span><span class="en">Coming soon to the App Store and Google Play.</span></p>
+  </section>
+
+  <section class="section"><div class="container">
+    <h2><span class="ar">كيف تلعب</span><span class="en">How to play</span></h2>
+    <p class="sub"><span class="ar">نقرة واحدة تدوّر القطعة — والباقي تفكير هادئ</span><span class="en">One tap rotates a piece — the rest is calm thinking</span></p>
+    <div class="grid">
+      <div class="feat">
+        <div class="ic" style="background:rgba(90,138,160,.16)">🔄</div>
+        <h3><span class="ar">دوّر الأنابيب</span><span class="en">Rotate the pipes</span></h3>
+        <p><span class="ar">انقر أي قطعة لتدور ربع دورة. صِل الطرق حتى يجري الماء من البئر عبر الشبكة.</span><span class="en">Tap any piece to turn it a quarter. Line the paths up until water runs from the well through the grid.</span></p>
+      </div>
+      <div class="feat">
+        <div class="ic" style="background:rgba(122,140,74,.16)">🌳</div>
+        <h3><span class="ar">اسقِ كل الأشجار</span><span class="en">Water every tree</span></h3>
+        <p><span class="ar">المرحلة تكتمل حين تصل المياه إلى كل شجرة — فتورق وتنتعش أمام عينيك.</span><span class="en">A level is complete when water reaches every tree — and they leaf out before your eyes.</span></p>
+      </div>
+      <div class="feat">
+        <div class="ic" style="background:rgba(240,184,64,.20)">💡</div>
+        <h3><span class="ar">تلميحات لطيفة</span><span class="en">Gentle hints</span></h3>
+        <p><span class="ar">تلميحان مجانيان في كل مرحلة يثبّتان قطعة في مكانها الصحيح. لا عقوبة ولا عدّاد.</span><span class="en">Two free hints in every level lock a piece into its right place. No penalty, no counter.</span></p>
+      </div>
+      <div class="feat">
+        <div class="ic" style="background:rgba(201,90,63,.14)">🗺️</div>
+        <h3><span class="ar">خريطة بستان تكبر</span><span class="en">A growing orchard map</span></h3>
+        <p><span class="ar">مع كل مرحلة يظهر على الخريطة شيء جديد: شجرة، مقعد، ممرّ — حتى يكتمل البستان.</span><span class="en">Every level adds something to the map: a tree, a bench, a path — until the orchard is complete.</span></p>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="section" style="padding-top:0"><div class="container">
+    <h2><span class="ar">لعبة تحترمك</span><span class="en">A game that respects you</span></h2>
+    <p class="sub"><span class="ar">شفافية كاملة حول ما تفعله اللعبة وما لا تفعله</span><span class="en">Full transparency about what the game does — and doesn't</span></p>
+    <div class="grid">
+      <div class="feat">
+        <div class="ic" style="background:rgba(122,140,74,.16)">🕊️</div>
+        <h3><span class="ar">هادئة بلا ضغط</span><span class="en">Calm, no pressure</span></h3>
+        <p><span class="ar">لا مؤقّت ولا خسارة ولا «حياة» تنفد. مشهد صوتي طبيعي فقط — ماء وطيور وريح — بلا موسيقى.</span><span class="en">No timer, no losing, no lives to run out. A natural soundscape only — water, birds and wind — with no music.</span></p>
+      </div>
+      <div class="feat">
+        <div class="ic" style="background:rgba(90,138,160,.16)">📴</div>
+        <h3><span class="ar">تعمل بلا إنترنت</span><span class="en">Plays offline</span></h3>
+        <p><span class="ar">كل المراحل داخل التطبيق، وتقدّمك محفوظ على جهازك. العب في وضع الطيران متى شئت.</span><span class="en">Every level ships inside the app and your progress is saved on your device. Play in airplane mode any time.</span></p>
+      </div>
+      <div class="feat">
+        <div class="ic" style="background:rgba(240,184,64,.20)">🔒</div>
+        <h3><span class="ar">بلا إعلانات ولا تتبّع</span><span class="en">No ads, no tracking</span></h3>
+        <p><span class="ar">لا إعلانات ولا تحليلات ولا حسابات. اللعبة لا تجمع أي بيانات عنك، وتقدّمك يبقى على جهازك.</span><span class="en">No ads, no analytics, no accounts. The game collects no data about you, and your progress stays on your device.</span></p>
+      </div>
+      <div class="feat">
+        <div class="ic" style="background:rgba(201,90,63,.14)">🌱</div>
+        <h3><span class="ar">مجانية بالكامل</span><span class="en">Free to play</span></h3>
+        <p><span class="ar">تُلعب كلها مجاناً، مع تلميحين مجانيين في كل مرحلة. المشتريات الوحيدة حزم تلميحات اختيارية. لا اشتراكات ولا صناديق مفاجآت.</span><span class="en">The whole game is free, with two free hints in every level. The only purchases are optional hint packs. No subscriptions, no loot boxes.</span></p>
+      </div>
+      <div class="feat">
+        <div class="ic" style="background:rgba(122,140,74,.16)">🔤</div>
+        <h3><span class="ar">عربية أولاً</span><span class="en">Arabic first</span></h3>
+        <p><span class="ar">مصمّمة بالعربية ومن اليمين إلى اليسار، بخط تجوّل، ومعها نسخة إنجليزية كاملة.</span><span class="en">Designed in Arabic and right-to-left, set in Tajawal, with a complete English version.</span></p>
+      </div>
+      <div class="feat">
+        <div class="ic" style="background:rgba(90,138,160,.16)">✅</div>
+        <h3><span class="ar">حلّ مضمون</span><span class="en">Always solvable</span></h3>
+        <p><span class="ar">كل مرحلة مرّت بمحلّل آلي قبل الشحن: لها حلّ، ولا تحتاج تخميناً.</span><span class="en">Every level passed an automatic solver before shipping: it has a solution and never needs guessing.</span></p>
+      </div>
+    </div>
+  </div></section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <nav>
+      <a href="privacy.html"><span class="ar">سياسة الخصوصية</span><span class="en">Privacy Policy</span></a>
+      <a href="terms.html"><span class="ar">شروط الاستخدام</span><span class="en">Terms of Use</span></a>
+      <a href="support.html"><span class="ar">الدعم</span><span class="en">Support</span></a>
+      <a href="mailto:info@mersal.org.ps" dir="ltr">info@mersal.org.ps</a>
+    </nav>
+    <span class="cp">© 2026 Mersal — <span class="ar">جميع الحقوق محفوظة</span><span class="en">All rights reserved</span></span>
+  </div>
+</footer>
+
+</body>
+</html>
