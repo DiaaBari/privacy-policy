@@ -1,16 +1,16 @@
-/* "دكّانة الحارة / Neighborhood Shop" — warm garden theme (bilingual AR/EN).
-   Same Mersal page pattern as GardenofWords/GardenofReading. */
+/* "دكّانة الحارة / Neighborhood Shop" — warm shop theme (bilingual AR/EN).
+   Palette mirrors the game's design tokens (orange & turquoise awning, cream paper, gold coins). */
 :root{
-  --bg-top:#fef4e6;   --bg-bottom:#f7ead7; --surface:#f5efe6;
-  --card:#fffaf2;     --card-2:#faf3e8;
-  --ink:#3d2818;      --body:#4d3524;      --sub:#5c4231;
-  --muted:#8a6f55;    --dim:#a08a70;
-  --terracotta:#c95a3f; --terracotta-deep:#a8442e; --terracotta-light:#d97550;
-  --gold:#f0b840;     --gold-deep:#c8920a;  --gold-stroke:#d99a20;
-  --olive:#7a8c4a;    --olive-deep:#5a6c30;
-  --slate:#5a8aa0;    --slate-deep:#3f6678;
-  --line:#e8dcc8;     --line-soft:rgba(201,90,63,.14);
-  --shadow:0 12px 30px rgba(122,84,52,.13);
+  --bg-top:#fff8e6;   --bg-bottom:#fff0cf; --surface:#fff3d6;
+  --card:#fffbf0;     --card-2:#fff6e2;
+  --ink:#1f2a3a;      --body:#33302a;      --sub:#4a4136;
+  --muted:#7a5a3a;    --dim:#9a8468;
+  --terracotta:#e07a12; --terracotta-deep:#c96a0a; --terracotta-light:#f08a1c;
+  --gold:#f2c230;     --gold-deep:#b08a12;  --gold-stroke:#e0a91c;
+  --olive:#2bb5a8;    --olive-deep:#09605e;
+  --slate:#b9773f;    --slate-deep:#7a4a22;
+  --line:#e8d3a8;     --line-soft:rgba(240,138,28,.14);
+  --shadow:0 12px 30px rgba(122,74,34,.13);
   --radius:20px;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -29,7 +29,7 @@ strong{color:var(--ink)}
 
 /* ── Header ── */
 header.site{
-  background:rgba(254,244,230,.88); position:sticky; top:0; z-index:10;
+  background:rgba(255,248,230,.9); position:sticky; top:0; z-index:10;
   border-bottom:1px solid var(--line); backdrop-filter:blur(8px);
 }
 header.site .container{display:flex;align-items:center;justify-content:space-between;height:70px;gap:10px}
@@ -45,18 +45,18 @@ nav.site a:hover{color:var(--terracotta);text-decoration:none}
   box-shadow:0 3px 0 var(--terracotta-deep);transition:transform .12s,box-shadow .12s}
 .langbtn:hover{transform:translateY(1px);box-shadow:0 2px 0 var(--terracotta-deep)}
 
-/* ── Garden ribbon (the trellis band under the header) ── */
-.ribbon{height:10px;
-  background:repeating-linear-gradient(-45deg,var(--olive) 0 14px,#8aa055 14px 28px);
-  opacity:.85}
+/* ── Awning ribbon (the shop's striped awning under the header) ── */
+.ribbon{height:12px;
+  background:repeating-linear-gradient(90deg,var(--terracotta-light) 0 28px,var(--olive) 28px 56px);
+  opacity:.9}
 
 /* ── Hero ── */
 .hero{text-align:center;padding:60px 0 46px}
 .hero .appicon{width:132px;height:132px;margin-bottom:16px;border-radius:30px;border:1px solid var(--line);
-  box-shadow:0 18px 40px rgba(122,84,52,.22)}
+  box-shadow:0 18px 40px rgba(122,74,34,.22)}
 .hero h1{font-size:46px;line-height:1.35;margin-bottom:14px}
 .hero .tag{font-size:20px;color:var(--sub);max-width:680px;margin:0 auto 28px}
-.badge-pill{display:inline-block;background:rgba(122,140,74,.10);border:1px solid var(--olive);
+.badge-pill{display:inline-block;background:rgba(43,181,168,.10);border:1px solid var(--olive);
   color:var(--olive-deep);border-radius:999px;padding:5px 16px;font-weight:600;font-size:15px;margin-bottom:20px}
 
 .soon-note{color:var(--muted);font-size:15px;margin-top:14px}
@@ -68,7 +68,7 @@ nav.site a:hover{color:var(--terracotta);text-decoration:none}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
 .feat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
 .feat .ic{width:54px;height:54px;border-radius:16px;display:flex;align-items:center;justify-content:center;
-  font-size:27px;margin-bottom:14px;border:1px solid rgba(61,40,24,.08)}
+  font-size:27px;margin-bottom:14px;border:1px solid rgba(31,42,58,.08)}
 .feat h3{font-size:21px;margin-bottom:6px}
 .feat p{color:var(--muted);font-size:16px}
 
@@ -84,7 +84,7 @@ nav.site a:hover{color:var(--terracotta);text-decoration:none}
 .doc p,.doc li{color:var(--sub);margin-bottom:12px}
 .doc ul,.doc ol{padding-inline-start:26px;margin-bottom:12px}
 .doc li::marker{color:var(--gold-stroke)}
-.doc .note{background:rgba(122,140,74,.08);border-inline-start:4px solid var(--olive);
+.doc .note{background:rgba(43,181,168,.08);border-inline-start:4px solid var(--olive);
   border-radius:12px;padding:14px 18px;margin:18px 0}
 .doc .note p,.doc .note li{color:var(--body)}
 .doc a{font-weight:600}
@@ -96,7 +96,7 @@ nav.site a:hover{color:var(--terracotta);text-decoration:none}
 .faq p{color:var(--muted);font-size:16px;margin:0}
 
 /* ── Contact card ── */
-.contact{background:linear-gradient(135deg,rgba(201,90,63,.12),rgba(240,184,64,.10) 70%);
+.contact{background:linear-gradient(135deg,rgba(240,138,28,.12),rgba(43,181,168,.10) 70%);
   border:1px solid var(--gold-stroke);
   color:var(--ink);border-radius:var(--radius);padding:30px;text-align:center;margin:24px 0}
 .contact h2{color:var(--ink);margin-bottom:8px}
@@ -115,7 +115,7 @@ nav.site a:hover{color:var(--terracotta);text-decoration:none}
   width:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;
   padding:12px 14px;font-family:inherit;font-size:16px;color:var(--ink);transition:border-color .15s,box-shadow .15s}
 .field input:focus,.field select:focus,.field textarea:focus{
-  outline:none;border-color:var(--terracotta);box-shadow:0 0 0 3px rgba(201,90,63,.16)}
+  outline:none;border-color:var(--terracotta);box-shadow:0 0 0 3px rgba(240,138,28,.18)}
 .field textarea{min-height:140px;resize:vertical}
 .btn{display:inline-block;background:linear-gradient(180deg,var(--terracotta-light),var(--terracotta));color:#fff;
   border:0;border-radius:999px;padding:13px 34px;font-family:'Cairo','Tajawal',sans-serif;
@@ -142,3 +142,6 @@ footer.site .cp{color:var(--dim);font-size:15px}
 /* ── Language toggle (Arabic default / English) ── */
 html[data-lang="ar"] .en{display:none !important}
 html[data-lang="en"] .ar{display:none !important}
+
+/* ── Hero icon on its own line above the badge ── */
+.hero .appicon{display:block;margin-inline:auto}
